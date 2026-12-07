@@ -4,8 +4,8 @@
   "versionCode": 4,
   "versionName": "2.1",
   "minSdk": 24,
-  "apkUrl": "https://attomwy.github.io/jogos-apk-atualizacoes/caderno-caca-palavras-2.1.apk",
+  "apkUrl": "https://raw.githubusercontent.com/attomwy/jogos-apk-atualizacoes/main/caderno-caca-palavras-2.1.apk",
   "sizeBytes": 280129,
-  "sha256": "0cb70540f37777c579576df754f0d5ccb40be91348a24d8dc18232c35720c2da",
+  "sha256": "3f6c2c87d121dd0ff32c887c3cf0a1c58f74ebdd908b55e29cdadb6cc62f589b",
   "signerCertificateSha256": "d08455b391029aad2208ca21f083e2b2fd24a0230a03575459a84777bf1da9ee"
 }
