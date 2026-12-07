@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "packageName": "br.com.jogosmemoria.caderno",
+  "versionCode": 4,
+  "versionName": "2.1",
+  "minSdk": 24,
+  "apkUrl": "https://attomwy.github.io/jogos-apk-atualizacoes/caderno-caca-palavras-2.1.apk",
+  "sizeBytes": 280129,
+  "sha256": "0cb70540f37777c579576df754f0d5ccb40be91348a24d8dc18232c35720c2da",
+  "signerCertificateSha256": "d08455b391029aad2208ca21f083e2b2fd24a0230a03575459a84777bf1da9ee"
+}
